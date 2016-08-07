@@ -1,0 +1,1 @@
+**Cell** - an atomic element of the organism inside game mechanics.
