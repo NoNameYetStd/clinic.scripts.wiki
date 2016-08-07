@@ -1,0 +1,1 @@
+**Joint** - interconnetion between cells wich defines density and properties of tissue formed by said Cells.
